@@ -1,0 +1,14 @@
+# Abaikan file model AI & bobot yang besar
+*.pt
+*.onnx
+*.tflite
+
+# Abaikan file video / hasil rekaman
+*.mp4
+*.avi
+
+# Abaikan folder dataset atau virtual environment
+dataset/
+runs/
+venv/
+__pycache__/
